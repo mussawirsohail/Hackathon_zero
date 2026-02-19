@@ -1,1 +1,1 @@
-# Hackathon-0
+# Hackathon-Zero
